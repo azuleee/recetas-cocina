@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function() {
  const recetas = [
   { nombre: "Paella Valenciana", ingredientes: ["arroz", "pollo"] },
-{ nombre: "Paella de Marisco", ingredientes: ["arroz", "gambas", "mejillones"] },
+{ nombre: "Paella de Marisco", ingredientes: ["arroz", "gambas"] },
  { nombre: "Tortilla de patatas", ingredientes: ["huevos", "patatas", "cebolla"]
 },
  { nombre: "Gazpacho", ingredientes: ["tomate", "pepino", "pimiento"] }
